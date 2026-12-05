@@ -1,8 +1,8 @@
 # Hi, I'm gs88888 👋
 
-I build small tools that work — mostly in Python, with C and C++ when the problem needs speed or control.
+Python · C · C++. I focus on automation and small utilities that actually get used.
 
-My focus is automation: taking work that gets done by hand every day and turning it into something that runs in seconds. I'd rather ship a small thing that works than describe a big thing that doesn't.
+I like turning work that gets done by hand every day into something that runs in seconds. Small, working, boring code beats large, impressive, broken code.
 
 - 🔧 Currently building: automation scripts and small utilities
 - 🤝 Open to: small freelance projects and open-source collaboration
