@@ -1,20 +1,22 @@
 # Hi, I'm gs88888 👋
 
-正在学写代码。
+I build small tools that work — mostly in Python, with C and C++ when the problem needs speed or control.
 
-- 🌱 正在学：Python · C · C++
-- 🛠 在做：自动化脚本、网页小工具
-- 📫 联系我：gs88888@users.noreply.github.com
+My focus is automation: taking work that gets done by hand every day and turning it into something that runs in seconds. I'd rather ship a small thing that works than describe a big thing that doesn't.
+
+- 🔧 Currently building: automation scripts and small utilities
+- 🤝 Open to: small freelance projects and open-source collaboration
+- 📬 Contact: gs88888@users.noreply.github.com
 
 ---
 
-### 技术栈
+### Stack
 
 ```text
-语言   Python · C · C++
-工具   Git
+Languages   Python · C · C++
+Tools       Git
 ```
 
-### 项目
+### Selected work
 
-整理中。
+*Coming soon.*
